@@ -2,7 +2,7 @@
 (function () {
   window.RADAR_LIVE_SIGNALS = {
   "version": 3,
-  "generatedAt": "2026-12-28T19:12:49.216Z",
+  "generatedAt": "2026-12-29T03:02:25.907Z",
   "status": "partial",
   "disclaimer": "实时队列以国内公开来源为优先，保留近 45 天待核验候选。未知字段保持未知；必须打开原始来源并由投资经理核验后，才能进入正式项目 / 活动信息池。",
   "refreshCadence": "每 4 小时自动采集并发布一次（GitHub Actions 尽力调度）",
@@ -12,8 +12,8 @@
     "maxEventCandidates": 120
   },
   "fresh": {
-    "projects": 2,
-    "events": 1
+    "projects": 4,
+    "events": 4
   },
   "sources": [
     {
@@ -21,7 +21,7 @@
       "name": "InfoQ 中文（国内 AI / 创业 / 产品新闻）",
       "url": "https://www.infoq.cn/feed",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -29,7 +29,7 @@
       "name": "量子位 RSS（国内 AI 新闻）",
       "url": "https://www.qbitai.com/feed",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -37,15 +37,15 @@
       "name": "36氪融资快报（公开融资 / 创业线索）",
       "url": "https://pitchhub.36kr.com/financing-flash",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
-      "records": 8
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
+      "records": 11
     },
     {
       "id": "36kr-rss-main",
       "name": "36氪 RSS（公开创投 / 科技资讯）",
       "url": "https://36kr.com/feed",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -53,7 +53,7 @@
       "name": "36氪文章 RSS（公开科技 / 创业报道）",
       "url": "https://36kr.com/feed-article",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -61,7 +61,7 @@
       "name": "36氪快讯 RSS（公开产品 / 融资快讯）",
       "url": "https://36kr.com/feed-newsflash",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -69,7 +69,7 @@
       "name": "雷峰网 RSS（人工智能 / 创业报道）",
       "url": "https://www.leiphone.com/feed/categoryRss/name/ai",
       "status": "error",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0,
       "message": "雷峰网 RSS（人工智能 / 创业报道）: HTTP 403"
     },
@@ -78,7 +78,7 @@
       "name": "雷峰网 RSS（机器人 / 创业报道）",
       "url": "https://www.leiphone.com/feed/categoryRss/name/robot",
       "status": "error",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0,
       "message": "雷峰网 RSS（机器人 / 创业报道）: HTTP 403"
     },
@@ -87,7 +87,7 @@
       "name": "雷峰网 RSS（智能驾驶 / 创业报道）",
       "url": "https://www.leiphone.com/feed/categoryRss/name/transportation",
       "status": "error",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0,
       "message": "雷峰网 RSS（智能驾驶 / 创业报道）: HTTP 403"
     },
@@ -96,7 +96,7 @@
       "name": "雷峰网 RSS（投融资 / 创业报道）",
       "url": "https://www.leiphone.com/feed/categoryRss/name/touzi",
       "status": "error",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0,
       "message": "雷峰网 RSS（投融资 / 创业报道）: HTTP 403"
     },
@@ -105,15 +105,15 @@
       "name": "活动行：北京 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%8C%97%E4%BA%AC&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
-      "records": 3
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
+      "records": 2
     },
     {
       "id": "huodongxing-shanghai",
       "name": "活动行：上海 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E4%B8%8A%E6%B5%B7&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 3
     },
     {
@@ -121,15 +121,15 @@
       "name": "活动行：深圳 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E6%B7%B1%E5%9C%B3&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
-      "records": 3
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
+      "records": 2
     },
     {
       "id": "huodongxing-hangzhou",
       "name": "活动行：杭州 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E6%9D%AD%E5%B7%9E&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 2
     },
     {
@@ -137,7 +137,7 @@
       "name": "活动行：广州 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%B9%BF%E5%B7%9E&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 3
     },
     {
@@ -145,7 +145,7 @@
       "name": "活动行：成都 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E6%88%90%E9%83%BD&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 3
     },
     {
@@ -153,7 +153,7 @@
       "name": "活动行：南京 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%8D%97%E4%BA%AC&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -161,7 +161,7 @@
       "name": "活动行：武汉 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E6%AD%A6%E6%B1%89&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -169,7 +169,7 @@
       "name": "活动行：苏州 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E8%8B%8F%E5%B7%9E&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 1
     },
     {
@@ -177,7 +177,7 @@
       "name": "活动行：西安 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E8%A5%BF%E5%AE%89&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 3
     },
     {
@@ -185,7 +185,7 @@
       "name": "活动行：重庆 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E9%87%8D%E5%BA%86&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -193,7 +193,7 @@
       "name": "活动行：天津 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%A4%A9%E6%B4%A5&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 2
     },
     {
@@ -201,7 +201,7 @@
       "name": "活动行：长沙 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E9%95%BF%E6%B2%99&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 2
     },
     {
@@ -209,7 +209,7 @@
       "name": "活动行：合肥 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%90%88%E8%82%A5&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 2
     },
     {
@@ -217,7 +217,7 @@
       "name": "活动行：厦门 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%8E%A6%E9%97%A8&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -225,7 +225,7 @@
       "name": "活动行：青岛 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E9%9D%92%E5%B2%9B&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -233,7 +233,7 @@
       "name": "活动行：宁波 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%AE%81%E6%B3%A2&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -241,23 +241,23 @@
       "name": "活动行：东莞 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E4%B8%9C%E8%8E%9E&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
-      "records": 0
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
+      "records": 2
     },
     {
       "id": "huodongxing-foshan",
       "name": "活动行：佛山 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E4%BD%9B%E5%B1%B1&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
-      "records": 0
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
+      "records": 2
     },
     {
       "id": "huodongxing-wuxi",
       "name": "活动行：无锡 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E6%97%A0%E9%94%A1&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -265,39 +265,39 @@
       "name": "活动行：济南 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E6%B5%8E%E5%8D%97&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
-      "records": 0
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
+      "records": 2
     },
     {
       "id": "huodongxing-zhengzhou",
       "name": "活动行：郑州 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E9%83%91%E5%B7%9E&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
-      "records": 0
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
+      "records": 3
     },
     {
       "id": "huodongxing-fuzhou",
       "name": "活动行：福州 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E7%A6%8F%E5%B7%9E&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
-      "records": 0
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
+      "records": 2
     },
     {
       "id": "huodongxing-kunming",
       "name": "活动行：昆明 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E6%98%86%E6%98%8E&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
-      "records": 0
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
+      "records": 3
     },
     {
       "id": "huodongxing-nanchang",
       "name": "活动行：南昌 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%8D%97%E6%98%8C&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -305,7 +305,7 @@
       "name": "活动行：沈阳 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E6%B2%88%E9%98%B3&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -313,7 +313,7 @@
       "name": "活动行：大连 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%A4%A7%E8%BF%9E&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     },
     {
@@ -321,11 +321,171 @@
       "name": "活动行：常州 AI 活动目录",
       "url": "https://www.huodongxing.com/events?city=%E5%B8%B8%E5%B7%9E&tag=AI",
       "status": "success",
-      "fetchedAt": "2026-12-28T19:12:49.216Z",
+      "fetchedAt": "2026-12-29T03:02:25.907Z",
       "records": 0
     }
   ],
   "projectCandidates": [
+    {
+      "id": "live-project-165p3q5",
+      "kind": "project",
+      "name": "樵弋连续完成两轮战略轮融资，推动AI计算光学产品批量落地",
+      "category": "国内创业 / 产品待核验",
+      "sourceName": "36氪融资快报（公开融资 / 创业线索）",
+      "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
+      "url": "https://36kr.com/p/4132702691010307",
+      "publishedAt": "15分钟前",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "stageHint": "阶段待核验",
+      "earlyStage": false,
+      "summary": "基于AI计算光学构建表面光物理模型，攻克复杂表面检测难题，成为行业稀缺的复杂光学检测能力提供者",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、创业 / 融资 / 产品关键词；自动收录为国内优先候选，不代表已确认公司、融资、所在地或投资价值。",
+      "unknowns": [
+        "公司主体与国内经营主体：待核验",
+        "融资阶段、金额与估值：未知",
+        "公开联系方式：待人工核验"
+      ],
+      "nextAction": "打开来源，先确认公司主体、主要经营地、AI 相关性与是否存在可验证融资 / 产品信息。",
+      "sources": [
+        {
+          "title": "36氪融资快报（公开融资 / 创业线索）",
+          "url": "https://36kr.com/p/4132702691010307",
+          "type": "公开新闻 / RSS"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 1,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-29T03:02:25.907Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 1,
+      "isNew": true
+    },
+    {
+      "id": "live-project-1s2235b",
+      "kind": "project",
+      "name": "蚂蚁灵波完成60亿元A轮融资，将加大具身原生基础模型研发投入",
+      "category": "国内早期创业 / 产品待核验",
+      "sourceName": "36氪融资快报（公开融资 / 创业线索）",
+      "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
+      "url": "https://36kr.com/newsflashes/4132671703082496",
+      "publishedAt": "51分钟前",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "stageHint": "A轮",
+      "earlyStage": true,
+      "summary": "36氪获悉，12月29日，蚂蚁灵波科技宣布完成60亿元A轮融资，20余家产业和财务投资机构参投。本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。在商业化方面，蚂蚁灵波已与钛虎、乐聚等机器人本体厂商，德迩象网、德马科技、数智启航、奕人科技等行业解决方案及二次开发集成商，落地具身智能在工业上下料、线束整理、物流包裹分拣、生活服务等场景的应用。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、创业 / 融资 / 产品关键词、标题 / 摘要阶段线索：A轮；自动收录为国内优先候选，不代表已确认公司、融资、所在地或投资价值。",
+      "unknowns": [
+        "公司主体与国内经营主体：待核验",
+        "融资阶段、金额与估值：未知",
+        "公开联系方式：待人工核验"
+      ],
+      "nextAction": "打开来源，先确认公司主体、主要经营地、AI 相关性与是否存在可验证融资 / 产品信息。",
+      "sources": [
+        {
+          "title": "36氪融资快报（公开融资 / 创业线索）",
+          "url": "https://36kr.com/newsflashes/4132671703082496",
+          "type": "公开新闻 / RSS"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 1,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-29T03:02:25.907Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 1,
+      "isNew": true
+    },
+    {
+      "id": "live-project-63miw2",
+      "kind": "project",
+      "name": "“麦麦科技”宣布完成2.4亿元A轮融资",
+      "category": "国内早期创业 / 产品待核验",
+      "sourceName": "36氪融资快报（公开融资 / 创业线索）",
+      "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
+      "url": "https://36kr.com/newsflashes/4132653535307528",
+      "publishedAt": "1小时前",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "stageHint": "A轮",
+      "earlyStage": true,
+      "summary": "近日，“麦麦科技”宣布完成2.4亿元A轮融资，投后估值38亿元，融资金额与估值再度刷新国内“AI+农业”赛道A轮融资纪录。本轮融资由国投智能、瑞石资本、春光证融、中马资本、黄山产投等新老股东联合注资。本轮资金将重点投向AI农业垂类模型研发、算力基础设施投入及海外市场拓展三大方向。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、创业 / 融资 / 产品关键词、国内主体 / 场景关键词、标题 / 摘要阶段线索：A轮；自动收录为国内优先候选，不代表已确认公司、融资、所在地或投资价值。",
+      "unknowns": [
+        "公司主体与国内经营主体：待核验",
+        "融资阶段、金额与估值：未知",
+        "公开联系方式：待人工核验"
+      ],
+      "nextAction": "打开来源，先确认公司主体、主要经营地、AI 相关性与是否存在可验证融资 / 产品信息。",
+      "sources": [
+        {
+          "title": "36氪融资快报（公开融资 / 创业线索）",
+          "url": "https://36kr.com/newsflashes/4132653535307528",
+          "type": "公开新闻 / RSS"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 1,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-29T03:02:25.907Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 1,
+      "isNew": true
+    },
+    {
+      "id": "live-project-1xxdx9k",
+      "kind": "project",
+      "name": "“橡鹿机器人”获数亿元新融资，融资总额超1亿美元",
+      "category": "国内创业 / 产品待核验",
+      "sourceName": "36氪融资快报（公开融资 / 创业线索）",
+      "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
+      "url": "https://36kr.com/newsflashes/4132585264752390",
+      "publishedAt": "2小时前",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "stageHint": "阶段待核验",
+      "earlyStage": false,
+      "summary": "36氪获悉，烹饪机器人公司“橡鹿机器人”接近完成新一轮数亿元融资，这是该公司7个月内获得的第二笔融资，年内融资总计超1亿美元。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、创业 / 融资 / 产品关键词；自动收录为国内优先候选，不代表已确认公司、融资、所在地或投资价值。",
+      "unknowns": [
+        "公司主体与国内经营主体：待核验",
+        "融资阶段、金额与估值：未知",
+        "公开联系方式：待人工核验"
+      ],
+      "nextAction": "打开来源，先确认公司主体、主要经营地、AI 相关性与是否存在可验证融资 / 产品信息。",
+      "sources": [
+        {
+          "title": "36氪融资快报（公开融资 / 创业线索）",
+          "url": "https://36kr.com/newsflashes/4132585264752390",
+          "type": "公开新闻 / RSS"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 1,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-29T03:02:25.907Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 1,
+      "isNew": true
+    },
     {
       "id": "live-project-mh4ly4",
       "kind": "project",
@@ -334,8 +494,8 @@
       "sourceName": "36氪融资快报（公开融资 / 创业线索）",
       "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
       "url": "https://36kr.com/p/4131727839291143",
-      "publishedAt": "8小时前",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
+      "publishedAt": "16小时前",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
       "stageHint": "阶段待核验",
       "earlyStage": false,
       "summary": "本轮融资是飞渡面向下一阶段技术竞争的资源组合。",
@@ -362,9 +522,9 @@
         "followup": 4
       },
       "firstCollectedAt": "2026-12-28T19:12:49.216Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 1,
-      "isNew": true
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 2,
+      "isNew": false
     },
     {
       "id": "live-project-iov5bv",
@@ -374,8 +534,8 @@
       "sourceName": "36氪融资快报（公开融资 / 创业线索）",
       "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
       "url": "https://36kr.com/p/4131608376600067",
-      "publishedAt": "10小时前",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
+      "publishedAt": "18小时前",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
       "stageHint": "A轮",
       "earlyStage": true,
       "summary": "扎根印尼做本地化面授，用AI闭环跑通高续费盈利。",
@@ -402,9 +562,9 @@
         "followup": 4
       },
       "firstCollectedAt": "2026-12-28T19:12:49.216Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 1,
-      "isNew": true
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 2,
+      "isNew": false
     },
     {
       "id": "live-project-cjeusk",
@@ -414,8 +574,8 @@
       "sourceName": "36氪融资快报（公开融资 / 创业线索）",
       "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
       "url": "https://36kr.com/newsflashes/4131291987502600",
-      "publishedAt": "16小时前",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
+      "publishedAt": "昨天",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
       "stageHint": "天使+轮",
       "earlyStage": true,
       "summary": "36氪获悉，角色机器人品牌Awaken所属公司杭州子念科技有限公司宣布完成数千万人民币天使+轮融资，由顺为资本独家投资。本轮融资将主要用于角色机器人产品研发及全球市场拓展。",
@@ -442,8 +602,8 @@
         "followup": 4
       },
       "firstCollectedAt": "2026-12-28T06:54:13.002Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 2,
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 3,
       "isNew": false
     },
     {
@@ -454,8 +614,8 @@
       "sourceName": "36氪融资快报（公开融资 / 创业线索）",
       "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
       "url": "https://36kr.com/newsflashes/4131233677960967",
-      "publishedAt": "17小时前",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
+      "publishedAt": "昨天",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
       "stageHint": "A轮",
       "earlyStage": true,
       "summary": "36氪获悉，东南亚教育科技公司“WonderMind”已于近日完成数百万美元A轮融资，本轮投资方包括东南亚投资机构及个人投资人，ATM Capital等老股东持续加注。本轮资金将主要用于线下学习中心网络拓展、AI技术研发及应用。",
@@ -482,8 +642,8 @@
         "followup": 4
       },
       "firstCollectedAt": "2026-12-28T06:54:13.002Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 2,
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 3,
       "isNew": false
     },
     {
@@ -494,8 +654,8 @@
       "sourceName": "36氪融资快报（公开融资 / 创业线索）",
       "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
       "url": "https://36kr.com/newsflashes/4131165482608130",
-      "publishedAt": "18小时前",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
+      "publishedAt": "昨天",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
       "stageHint": "Pre-A轮",
       "earlyStage": true,
       "summary": "36氪获悉，微型人形机器人企业“灵童机器人”近日完成近亿元Pre-A轮融资，资方为西湖科创投和清智资本，鞍羽资本担任长期独家财务顾问。本轮融资将主要用于产品交付、生产工厂建设、用户体验相关研发，以及新产品和外部IP合作产品的开发。",
@@ -522,8 +682,8 @@
         "followup": 4
       },
       "firstCollectedAt": "2026-12-28T06:54:13.002Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 2,
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 3,
       "isNew": false
     },
     {
@@ -535,7 +695,7 @@
       "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
       "url": "https://36kr.com/p/4125824482087425",
       "publishedAt": "2026-12-26",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
       "stageHint": "A+轮",
       "earlyStage": true,
       "summary": "向具备自主感知、任务判断能力的水域智能体演进。",
@@ -562,8 +722,8 @@
         "followup": 4
       },
       "firstCollectedAt": "2026-12-26T14:57:37.734Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 8,
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 9,
       "isNew": false
     },
     {
@@ -575,7 +735,7 @@
       "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
       "url": "https://36kr.com/p/4126212773829120",
       "publishedAt": "2026-12-25",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
       "stageHint": "天使轮",
       "earlyStage": true,
       "summary": "宠物经济正在进入一个新的阶段。",
@@ -602,8 +762,8 @@
         "followup": 4
       },
       "firstCollectedAt": "2026-12-25T11:37:42.268Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 12,
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 13,
       "isNew": false
     },
     {
@@ -4965,169 +5125,1109 @@
       "lastSeenAt": "2026-11-30T08:39:06.979Z",
       "seenCount": 12,
       "isNew": false
-    },
+    }
+  ],
+  "eventCandidates": [
     {
-      "id": "live-project-1lk1sai",
-      "kind": "project",
-      "name": "水木创投领投，三百万套力控系统量产团队「影拓传感」获天使轮融资，把多维力感知做进机器人执行单元",
-      "category": "国内早期创业 / 产品待核验",
-      "sourceName": "36氪融资快报（公开融资 / 创业线索）",
-      "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
-      "url": "https://36kr.com/p/4083227918013575",
-      "publishedAt": "2026-11-24",
-      "collectedAt": "2026-11-29T22:43:14.361Z",
-      "stageHint": "天使轮",
-      "earlyStage": true,
-      "summary": "影拓传感获天使轮融资，研集感知传动控制的执行单元",
+      "id": "live-event-17gqjxu",
+      "kind": "event",
+      "name": "AI落地工坊·教育专场：AI时代，父母如何培养孩子的AI思维",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：上海 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E4%B8%8A%E6%B5%B7&tag=AI",
+      "url": "https://www.huodongxing.com/event/9893191251000",
+      "publishedAt": "01/06 周三 14:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 上海 AI 公开目录收录。主办方：归心谷；具体议程、嘉宾与项目展示需打开活动页核验。",
       "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、创业 / 融资 / 产品关键词、标题 / 摘要阶段线索：天使轮；自动收录为国内优先候选，不代表已确认公司、融资、所在地或投资价值。",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
       "unknowns": [
-        "公司主体与国内经营主体：待核验",
-        "融资阶段、金额与估值：未知",
-        "公开联系方式：待人工核验"
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
       ],
-      "nextAction": "打开来源，先确认公司主体、主要经营地、AI 相关性与是否存在可验证融资 / 产品信息。",
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/06 周三 14:00（活动行列表页，年份待核验）",
+        "location": "上海闵行",
+        "mode": "线下 / 待核验",
+        "organizer": "归心谷"
+      },
       "sources": [
         {
-          "title": "36氪融资快报（公开融资 / 创业线索）",
-          "url": "https://36kr.com/p/4083227918013575",
-          "type": "公开新闻 / RSS"
+          "title": "活动行：上海 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/9893191251000",
+          "type": "公开活动目录"
         }
       ],
       "score": {
         "novelty": 5,
         "source": 3,
         "relevance": 4,
-        "completeness": 1,
+        "completeness": 2,
         "followup": 4
       },
-      "firstCollectedAt": "2026-11-24T14:57:30.686Z",
-      "lastSeenAt": "2026-11-29T22:43:14.361Z",
-      "seenCount": 13,
-      "isNew": false
+      "firstCollectedAt": "2026-12-29T03:02:25.907Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 1,
+      "isNew": true
     },
     {
-      "id": "live-project-kd1xyg",
-      "kind": "project",
-      "name": "“天云创鸿”完成近亿元A轮融资",
-      "category": "国内早期创业 / 产品待核验",
-      "sourceName": "36氪融资快报（公开融资 / 创业线索）",
-      "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
-      "url": "https://36kr.com/newsflashes/4083484097898886",
-      "publishedAt": "2026-11-24",
-      "collectedAt": "2026-11-29T22:43:14.361Z",
-      "stageHint": "A轮",
-      "earlyStage": true,
-      "summary": "36氪获悉，“天云创鸿”完成近亿元A轮融资，本轮由阿里汇富基金、善合投资领投，多名产业投资人跟投。资金将用于AI与开源鸿蒙技术研发、产品迭代及生态拓展，持续输出产业数字化解决方案。",
+      "id": "live-event-1r2x0gt",
+      "kind": "event",
+      "name": "上海市人工智能技术协会二届四次会员大会暨AI 赋能场景创新：案例与实践分享会",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：上海 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E4%B8%8A%E6%B5%B7&tag=AI",
+      "url": "https://www.huodongxing.com/event/3891587667500",
+      "publishedAt": "01/19 周二 08:30（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 上海 AI 公开目录收录。主办方：上海市人工智能技术协会；具体议程、嘉宾与项目展示需打开活动页核验。",
       "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、创业 / 融资 / 产品关键词、标题 / 摘要阶段线索：A轮；自动收录为国内优先候选，不代表已确认公司、融资、所在地或投资价值。",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
       "unknowns": [
-        "公司主体与国内经营主体：待核验",
-        "融资阶段、金额与估值：未知",
-        "公开联系方式：待人工核验"
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
       ],
-      "nextAction": "打开来源，先确认公司主体、主要经营地、AI 相关性与是否存在可验证融资 / 产品信息。",
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/19 周二 08:30（活动行列表页，年份待核验）",
+        "location": "上海闵行",
+        "mode": "线下 / 待核验",
+        "organizer": "上海市人工智能技术协会"
+      },
       "sources": [
         {
-          "title": "36氪融资快报（公开融资 / 创业线索）",
-          "url": "https://36kr.com/newsflashes/4083484097898886",
-          "type": "公开新闻 / RSS"
+          "title": "活动行：上海 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/3891587667500",
+          "type": "公开活动目录"
         }
       ],
       "score": {
         "novelty": 5,
         "source": 3,
         "relevance": 4,
-        "completeness": 1,
+        "completeness": 2,
         "followup": 4
       },
-      "firstCollectedAt": "2026-11-24T14:57:30.686Z",
-      "lastSeenAt": "2026-11-29T22:43:14.361Z",
-      "seenCount": 13,
-      "isNew": false
+      "firstCollectedAt": "2026-12-29T03:02:25.907Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 1,
+      "isNew": true
     },
     {
-      "id": "live-project-7w9vti",
-      "kind": "project",
-      "name": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-      "category": "国内创业 / 产品待核验",
-      "sourceName": "量子位 RSS（国内 AI 新闻）",
-      "sourceUrl": "https://www.qbitai.com/feed",
-      "url": "https://www.qbitai.com/2026/11/512916.html",
-      "publishedAt": "2026-11-26T06:41:23.000Z",
-      "collectedAt": "2026-11-27T00:38:46.421Z",
-      "stageHint": "阶段待核验",
-      "earlyStage": false,
-      "summary": "30秒一镜到底，可自动编排镜头",
+      "id": "live-event-143xwb8",
+      "kind": "event",
+      "name": "AI 漫剧风口怎么抓？海讯星算带你学漫剧带货｜现场实操，从制作到变现",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：深圳 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%B7%B1%E5%9C%B3&tag=AI",
+      "url": "https://www.huodongxing.com/event/5893622541311",
+      "publishedAt": "01/09 周六 09:30（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 深圳 AI 公开目录收录。主办方：海讯星算；具体议程、嘉宾与项目展示需打开活动页核验。",
       "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、创业 / 融资 / 产品关键词、国内主体 / 场景关键词；自动收录为国内优先候选，不代表已确认公司、融资、所在地或投资价值。",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
       "unknowns": [
-        "公司主体与国内经营主体：待核验",
-        "融资阶段、金额与估值：未知",
-        "公开联系方式：待人工核验"
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
       ],
-      "nextAction": "打开来源，先确认公司主体、主要经营地、AI 相关性与是否存在可验证融资 / 产品信息。",
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/09 周六 09:30（活动行列表页，年份待核验）",
+        "location": "广东深圳",
+        "mode": "线下 / 待核验",
+        "organizer": "海讯星算"
+      },
       "sources": [
         {
-          "title": "量子位 RSS（国内 AI 新闻）",
-          "url": "https://www.qbitai.com/2026/11/512916.html",
-          "type": "公开新闻 / RSS"
+          "title": "活动行：深圳 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/5893622541311",
+          "type": "公开活动目录"
         }
       ],
       "score": {
         "novelty": 5,
-        "source": 4,
+        "source": 3,
         "relevance": 4,
-        "completeness": 1,
+        "completeness": 2,
         "followup": 4
       },
-      "firstCollectedAt": "2026-11-26T13:59:16.892Z",
-      "lastSeenAt": "2026-11-27T00:38:46.421Z",
+      "firstCollectedAt": "2026-12-29T03:02:25.907Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 1,
+      "isNew": true
+    },
+    {
+      "id": "live-event-f77yvw",
+      "kind": "event",
+      "name": "免费学习AI获客与成交",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：昆明 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%98%86%E6%98%8E&tag=AI",
+      "url": "https://www.huodongxing.com/event/1893615121900",
+      "publishedAt": "01/02 周六 14:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 昆明 AI 公开目录收录。主办方：AI 落地社；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/02 周六 14:00（活动行列表页，年份待核验）",
+        "location": "云南昆明",
+        "mode": "线下 / 待核验",
+        "organizer": "AI 落地社"
+      },
+      "sources": [
+        {
+          "title": "活动行：昆明 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/1893615121900",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-29T03:02:25.907Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 1,
+      "isNew": true
+    },
+    {
+      "id": "live-event-qnlhlo",
+      "kind": "event",
+      "name": "具身智能与物理AI论坛",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：北京 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%8C%97%E4%BA%AC&tag=AI",
+      "url": "https://www.huodongxing.com/event/2892904359900",
+      "publishedAt": "01/13 周三 09:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 北京 AI 公开目录收录。主办方：深圳热点资讯有限公司；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/13 周三 09:00（活动行列表页，年份待核验）",
+        "location": "北京海淀",
+        "mode": "线下 / 待核验",
+        "organizer": "深圳热点资讯有限公司"
+      },
+      "sources": [
+        {
+          "title": "活动行：北京 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/2892904359900",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-24T11:40:04.789Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 6,
+      "isNew": false
+    },
+    {
+      "id": "live-event-yodus7",
+      "kind": "event",
+      "name": "（12.30/北京站）爱搜GEO主题沙龙：AI全域获客增长（右滑解锁更多城市→）",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：北京 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%8C%97%E4%BA%AC&tag=AI",
+      "url": "https://www.huodongxing.com/event/6887983777511",
+      "publishedAt": "明天 13:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 北京 AI 公开目录收录。主办方：AIDSO爱搜；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "明天 13:00（活动行列表页，年份待核验）",
+        "location": "北京朝阳",
+        "mode": "线下 / 待核验",
+        "organizer": "AIDSO爱搜"
+      },
+      "sources": [
+        {
+          "title": "活动行：北京 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/6887983777511",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-20T05:15:37.457Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 7,
+      "isNew": false
+    },
+    {
+      "id": "live-event-ybol95",
+      "kind": "event",
+      "name": "AI 创变 智探未来新天地",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：上海 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E4%B8%8A%E6%B5%B7&tag=AI",
+      "url": "https://www.huodongxing.com/event/1815998892687",
+      "publishedAt": "文艺生活（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 上海 AI 公开目录收录。主办方：文艺生活；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "文艺生活（活动行列表页，年份待核验）",
+        "location": "上海",
+        "mode": "线下 / 待核验",
+        "organizer": "文艺生活"
+      },
+      "sources": [
+        {
+          "title": "活动行：上海 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/1815998892687",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-09-24T13:36:02.560Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 274,
+      "isNew": false
+    },
+    {
+      "id": "live-event-9ekeji",
+      "kind": "event",
+      "name": "AI智能体引爆TikTok跨境电商 | WorkBuddy+Codex一天跑通跨境经营全链路",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：深圳 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%B7%B1%E5%9C%B3&tag=AI",
+      "url": "https://www.huodongxing.com/event/1887546683400",
+      "publishedAt": "01/13 周三 09:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 深圳 AI 公开目录收录。主办方：TikTok 卖家门户网TKFFF；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/13 周三 09:00（活动行列表页，年份待核验）",
+        "location": "广东深圳",
+        "mode": "线下 / 待核验",
+        "organizer": "TikTok 卖家门户网TKFFF"
+      },
+      "sources": [
+        {
+          "title": "活动行：深圳 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/1887546683400",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-16T09:13:46.693Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 19,
+      "isNew": false
+    },
+    {
+      "id": "live-event-1f8zd4v",
+      "kind": "event",
+      "name": "GAIC 杭州全球人工智能大会———钱塘论智，生态协同",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：杭州 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%9D%AD%E5%B7%9E&tag=AI",
+      "url": "https://www.huodongxing.com/event/5890614690100",
+      "publishedAt": "03/25 周四 ~ 03/27 周六（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 杭州 AI 公开目录收录。主办方：全球人工智能大会GAIC组委会；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "03/25 周四 ~ 03/27 周六（活动行列表页，年份待核验）",
+        "location": "浙江杭州",
+        "mode": "线下 / 待核验",
+        "organizer": "全球人工智能大会GAIC组委会"
+      },
+      "sources": [
+        {
+          "title": "活动行：杭州 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/5890614690100",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-25T11:37:42.268Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 5,
+      "isNew": false
+    },
+    {
+      "id": "live-event-1554v23",
+      "kind": "event",
+      "name": "AI教育论坛",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：广州 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%B9%BF%E5%B7%9E&tag=AI",
+      "url": "https://www.huodongxing.com/event/4888115084800",
+      "publishedAt": "01/06 周三 09:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 广州 AI 公开目录收录。主办方：校长邦；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/06 周三 09:00（活动行列表页，年份待核验）",
+        "location": "广东广州",
+        "mode": "线下 / 待核验",
+        "organizer": "校长邦"
+      },
+      "sources": [
+        {
+          "title": "活动行：广州 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/4888115084800",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-22T19:26:56.317Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 10,
+      "isNew": false
+    },
+    {
+      "id": "live-event-yj7xbv",
+      "kind": "event",
+      "name": "第十四届消费品数字科技大会暨AI大会",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：广州 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%B9%BF%E5%B7%9E&tag=AI",
+      "url": "https://www.huodongxing.com/event/2890853563000",
+      "publishedAt": "03/26 周五 09:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 广州 AI 公开目录收录。主办方：上海智汇极光网络科技有限公司；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "03/26 周五 09:00（活动行列表页，年份待核验）",
+        "location": "广东广州",
+        "mode": "线下 / 待核验",
+        "organizer": "上海智汇极光网络科技有限公司"
+      },
+      "sources": [
+        {
+          "title": "活动行：广州 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/2890853563000",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-11T05:57:31.783Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 34,
+      "isNew": false
+    },
+    {
+      "id": "live-event-tjyl9",
+      "kind": "event",
+      "name": "AI 向实・2027 中国 AI 峰会",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：成都 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%88%90%E9%83%BD&tag=AI",
+      "url": "https://www.huodongxing.com/event/9892003735300",
+      "publishedAt": "01/09 周六 14:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 成都 AI 公开目录收录。主办方：浸成集团；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/09 周六 14:00（活动行列表页，年份待核验）",
+        "location": "四川成都",
+        "mode": "线下 / 待核验",
+        "organizer": "浸成集团"
+      },
+      "sources": [
+        {
+          "title": "活动行：成都 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/9892003735300",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-25T18:48:18.011Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 6,
+      "isNew": false
+    },
+    {
+      "id": "live-event-137p28p",
+      "kind": "event",
+      "name": "AI 向实・2027 中国 AI 峰会",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：成都 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%88%90%E9%83%BD&tag=AI",
+      "url": "https://www.huodongxing.com/event/5891749154000",
+      "publishedAt": "01/09 周六 14:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 成都 AI 公开目录收录。主办方：浸成创投；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/09 周六 14:00（活动行列表页，年份待核验）",
+        "location": "四川成都",
+        "mode": "线下 / 待核验",
+        "organizer": "浸成创投"
+      },
+      "sources": [
+        {
+          "title": "活动行：成都 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/5891749154000",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-25T18:48:18.011Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 6,
+      "isNew": false
+    },
+    {
+      "id": "live-event-1yz90vs",
+      "kind": "event",
+      "name": "AI＋教育赛道新风口轻创峰会",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：西安 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E8%A5%BF%E5%AE%89&tag=AI",
+      "url": "https://www.huodongxing.com/event/3889832692011",
+      "publishedAt": "12/02 周三 ~ 01/31 周日（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 西安 AI 公开目录收录。主办方：科米研学社；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "12/02 周三 ~ 01/31 周日（活动行列表页，年份待核验）",
+        "location": "陕西西安",
+        "mode": "线下 / 待核验",
+        "organizer": "科米研学社"
+      },
+      "sources": [
+        {
+          "title": "活动行：西安 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/3889832692011",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-23T11:37:05.010Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 19,
+      "isNew": false
+    },
+    {
+      "id": "live-event-qc8191",
+      "kind": "event",
+      "name": "西安线下Workbuddy办公AI实战营",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：西安 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E8%A5%BF%E5%AE%89&tag=AI",
+      "url": "https://www.huodongxing.com/event/8891928962500",
+      "publishedAt": "01/16 周六 09:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 西安 AI 公开目录收录。主办方：乾策数智；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/16 周六 09:00（活动行列表页，年份待核验）",
+        "location": "陕西西安",
+        "mode": "线下 / 待核验",
+        "organizer": "乾策数智"
+      },
+      "sources": [
+        {
+          "title": "活动行：西安 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/8891928962500",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-17T15:10:09.693Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 14,
+      "isNew": false
+    },
+    {
+      "id": "live-event-cj54hg",
+      "kind": "event",
+      "name": "天津企业家创新沙龙2027春季创业营-加入中国一线的创业者社区:前沿创新项目AI机器人AI芯片/基础模型/推理模型",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：天津 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%A4%A9%E6%B4%A5&tag=AI",
+      "url": "https://www.huodongxing.com/event/6890701858611",
+      "publishedAt": "03/28 周日 13:30（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 天津 AI 公开目录收录。主办方：INVENTORS CLUB；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "03/28 周日 13:30（活动行列表页，年份待核验）",
+        "location": "天津南开",
+        "mode": "线下 / 待核验",
+        "organizer": "INVENTORS CLUB"
+      },
+      "sources": [
+        {
+          "title": "活动行：天津 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/6890701858611",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-27T05:57:42.088Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 6,
+      "isNew": false
+    },
+    {
+      "id": "live-event-1w1wumx",
+      "kind": "event",
+      "name": "1月16日|【长职协 AI 实战工坊· 第 13 期】把运营中台搭起来，释放团队创造力 🤖",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：长沙 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E9%95%BF%E6%B2%99&tag=AI",
+      "url": "https://www.huodongxing.com/event/2891559567000",
+      "publishedAt": "01/16 周六 14:30（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 长沙 AI 公开目录收录。主办方：王雅琴(violet)-黄金时代培训提升；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/16 周六 14:30（活动行列表页，年份待核验）",
+        "location": "湖南长沙",
+        "mode": "线下 / 待核验",
+        "organizer": "王雅琴(violet)-黄金时代培训提升"
+      },
+      "sources": [
+        {
+          "title": "活动行：长沙 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/2891559567000",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-14T03:50:23.960Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 32,
+      "isNew": false
+    },
+    {
+      "id": "live-event-1n030mo",
+      "kind": "event",
+      "name": "OPC同行社合肥站｜2027，如何组建你的第一支AI团队？",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：合肥 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%90%88%E8%82%A5&tag=AI",
+      "url": "https://www.huodongxing.com/event/2892816936411",
+      "publishedAt": "01/10 周日 14:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 合肥 AI 公开目录收录。主办方：OPC同行社；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/10 周日 14:00（活动行列表页，年份待核验）",
+        "location": "安徽合肥",
+        "mode": "线下 / 待核验",
+        "organizer": "OPC同行社"
+      },
+      "sources": [
+        {
+          "title": "活动行：合肥 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/2892816936411",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-23T00:32:43.794Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 20,
+      "isNew": false
+    },
+    {
+      "id": "live-event-ty7501",
+      "kind": "event",
+      "name": "OPC 同行社 · 东莞第 4 期｜学了一年 AI，怎么从“收藏夹”走到“真落地”？",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：东莞 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E4%B8%9C%E8%8E%9E&tag=AI",
+      "url": "https://www.huodongxing.com/event/8891794491911",
+      "publishedAt": "12/27 周日 14:30（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 东莞 AI 公开目录收录。主办方：OPC同行社；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "12/27 周日 14:30（活动行列表页，年份待核验）",
+        "location": "广东东莞",
+        "mode": "线下 / 待核验",
+        "organizer": "OPC同行社"
+      },
+      "sources": [
+        {
+          "title": "活动行：东莞 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/8891794491911",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-16T21:12:22.512Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 10,
+      "isNew": false
+    },
+    {
+      "id": "live-event-w4u6pe",
+      "kind": "event",
+      "name": "他播 AI 直播 变现峰会--佛山站",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：佛山 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E4%BD%9B%E5%B1%B1&tag=AI",
+      "url": "https://www.huodongxing.com/event/8892904653200",
+      "publishedAt": "今天 13:30（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 佛山 AI 公开目录收录。主办方：波哥Ai商业实战；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "今天 13:30（活动行列表页，年份待核验）",
+        "location": "广东佛山",
+        "mode": "线下 / 待核验",
+        "organizer": "波哥Ai商业实战"
+      },
+      "sources": [
+        {
+          "title": "活动行：佛山 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/8892904653200",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-23T11:37:05.010Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 13,
+      "isNew": false
+    },
+    {
+      "id": "live-event-1q15mvn",
+      "kind": "event",
+      "name": "AI 视频切磋大会 · 济南站",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：济南 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%B5%8E%E5%8D%97&tag=AI",
+      "url": "https://www.huodongxing.com/event/8892175328400",
+      "publishedAt": "12/27 周日 13:30（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 济南 AI 公开目录收录。主办方：灵智未界；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "12/27 周日 13:30（活动行列表页，年份待核验）",
+        "location": "山东济南",
+        "mode": "线下 / 待核验",
+        "organizer": "灵智未界"
+      },
+      "sources": [
+        {
+          "title": "活动行：济南 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/8892175328400",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-24T11:40:04.789Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 8,
+      "isNew": false
+    },
+    {
+      "id": "live-event-1yp5jmg",
+      "kind": "event",
+      "name": "AI实战应用分享会",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：郑州 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E9%83%91%E5%B7%9E&tag=AI",
+      "url": "https://www.huodongxing.com/event/1892871902900",
+      "publishedAt": "12/26 周六 14:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 郑州 AI 公开目录收录。主办方：吉平；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "12/26 周六 14:00（活动行列表页，年份待核验）",
+        "location": "河南郑州",
+        "mode": "线下 / 待核验",
+        "organizer": "吉平"
+      },
+      "sources": [
+        {
+          "title": "活动行：郑州 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/1892871902900",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-24T11:40:04.789Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 5,
+      "isNew": false
+    },
+    {
+      "id": "live-event-167780s",
+      "kind": "event",
+      "name": "OPC同行社12月沙龙郑州站｜AI实战应用分享会：从个人提效到内容创作",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：郑州 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E9%83%91%E5%B7%9E&tag=AI",
+      "url": "https://www.huodongxing.com/event/7892816640311",
+      "publishedAt": "12/26 周六 14:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 郑州 AI 公开目录收录。主办方：OPC同行社；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "12/26 周六 14:00（活动行列表页，年份待核验）",
+        "location": "河南郑州",
+        "mode": "线下 / 待核验",
+        "organizer": "OPC同行社"
+      },
+      "sources": [
+        {
+          "title": "活动行：郑州 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/7892816640311",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-24T11:40:04.789Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 5,
+      "isNew": false
+    },
+    {
+      "id": "live-event-1eo18fm",
+      "kind": "event",
+      "name": "AI技能变现公开课：如何将AI能力转化为商业价值？",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：福州 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E7%A6%8F%E5%B7%9E&tag=AI",
+      "url": "https://www.huodongxing.com/event/6893519395211",
+      "publishedAt": "01/03 周日 14:00（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 福州 AI 公开目录收录。主办方：OPC同行社；具体议程、嘉宾与项目展示需打开活动页核验。",
+      "confidence": "待核验",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
+      "unknowns": [
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
+      ],
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "01/03 周日 14:00（活动行列表页，年份待核验）",
+        "location": "福建福州",
+        "mode": "线下 / 待核验",
+        "organizer": "OPC同行社"
+      },
+      "sources": [
+        {
+          "title": "活动行：福州 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/6893519395211",
+          "type": "公开活动目录"
+        }
+      ],
+      "score": {
+        "novelty": 5,
+        "source": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "followup": 4
+      },
+      "firstCollectedAt": "2026-12-28T06:54:13.002Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
       "seenCount": 2,
       "isNew": false
     },
     {
-      "id": "live-project-dqiksv",
-      "kind": "project",
-      "name": "“杉数科技”完成数亿元人民币D轮融资",
-      "category": "国内创业 / 产品待核验",
-      "sourceName": "36氪融资快报（公开融资 / 创业线索）",
-      "sourceUrl": "https://pitchhub.36kr.com/financing-flash",
-      "url": "https://36kr.com/newsflashes/4082182799250307",
-      "publishedAt": "2026-11-23",
-      "collectedAt": "2026-11-27T00:38:46.421Z",
-      "stageHint": "阶段待核验",
-      "earlyStage": false,
-      "summary": "36氪获悉，决策式AI厂商“杉数科技”宣布完成数亿元人民币D轮融资，投资方包括国家绿色发展基金、上海集成电路产业投资基金、普陀资本等。本次融资将用于决策式AI技术与产品的持续研发及规模化应用落地。",
+      "id": "live-event-ec8b4p",
+      "kind": "event",
+      "name": "WorkBuddy大使在行动：文旅的AI免费公开课",
+      "category": "国内 AI 活动待核验",
+      "sourceName": "活动行：昆明 AI 活动目录",
+      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%98%86%E6%98%8E&tag=AI",
+      "url": "https://www.huodongxing.com/event/2893067691000",
+      "publishedAt": "12/26 周六 14:30（活动行列表页，年份待核验）",
+      "collectedAt": "2026-12-29T03:02:25.907Z",
+      "summary": "活动行 昆明 AI 公开目录收录。主办方：云南省旅游民宿行业协会；具体议程、嘉宾与项目展示需打开活动页核验。",
       "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、创业 / 融资 / 产品关键词、国内主体 / 场景关键词；自动收录为国内优先候选，不代表已确认公司、融资、所在地或投资价值。",
+      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
       "unknowns": [
-        "公司主体与国内经营主体：待核验",
-        "融资阶段、金额与估值：未知",
-        "公开联系方式：待人工核验"
+        "主办方、嘉宾和实际参与人群：待核验",
+        "活动质量与项目发现价值：待人工筛选",
+        "公开联系入口：请以来源页为准"
       ],
-      "nextAction": "打开来源，先确认公司主体、主要经营地、AI 相关性与是否存在可验证融资 / 产品信息。",
+      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
+      "eventMeta": {
+        "startDate": "12/26 周六 14:30（活动行列表页，年份待核验）",
+        "location": "云南昆明",
+        "mode": "线下 / 待核验",
+        "organizer": "云南省旅游民宿行业协会"
+      },
       "sources": [
         {
-          "title": "36氪融资快报（公开融资 / 创业线索）",
-          "url": "https://36kr.com/newsflashes/4082182799250307",
-          "type": "公开新闻 / RSS"
+          "title": "活动行：昆明 AI 活动目录",
+          "url": "https://www.huodongxing.com/event/2893067691000",
+          "type": "公开活动目录"
         }
       ],
       "score": {
         "novelty": 5,
         "source": 3,
         "relevance": 4,
-        "completeness": 1,
+        "completeness": 2,
         "followup": 4
       },
-      "firstCollectedAt": "2026-11-23T14:51:49.119Z",
-      "lastSeenAt": "2026-11-27T00:38:46.421Z",
-      "seenCount": 8,
+      "firstCollectedAt": "2026-12-25T00:20:36.882Z",
+      "lastSeenAt": "2026-12-29T03:02:25.907Z",
+      "seenCount": 5,
       "isNew": false
-    }
-  ],
-  "eventCandidates": [
+    },
     {
       "id": "live-event-p0llkt",
       "kind": "event",
@@ -5170,7 +6270,7 @@
       "firstCollectedAt": "2026-12-28T19:12:49.216Z",
       "lastSeenAt": "2026-12-28T19:12:49.216Z",
       "seenCount": 1,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "live-event-5gj13m",
@@ -5258,50 +6358,6 @@
       "firstCollectedAt": "2026-12-26T14:57:37.734Z",
       "lastSeenAt": "2026-12-28T19:12:49.216Z",
       "seenCount": 3,
-      "isNew": false
-    },
-    {
-      "id": "live-event-ybol95",
-      "kind": "event",
-      "name": "AI 创变 智探未来新天地",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：北京 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%8C%97%E4%BA%AC&tag=AI",
-      "url": "https://www.huodongxing.com/event/1815998892687",
-      "publishedAt": "文艺生活（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 北京 AI 公开目录收录。主办方：文艺生活；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "文艺生活（活动行列表页，年份待核验）",
-        "location": "北京",
-        "mode": "线下 / 待核验",
-        "organizer": "文艺生活"
-      },
-      "sources": [
-        {
-          "title": "活动行：北京 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/1815998892687",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-09-24T13:36:02.560Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 273,
       "isNew": false
     },
     {
@@ -5393,50 +6449,6 @@
       "isNew": false
     },
     {
-      "id": "live-event-9ekeji",
-      "kind": "event",
-      "name": "AI智能体引爆TikTok跨境电商 | WorkBuddy+Codex一天跑通跨境经营全链路",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：深圳 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%B7%B1%E5%9C%B3&tag=AI",
-      "url": "https://www.huodongxing.com/event/1887546683400",
-      "publishedAt": "01/13 周三 09:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 深圳 AI 公开目录收录。主办方：TikTok 卖家门户网TKFFF；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "01/13 周三 09:00（活动行列表页，年份待核验）",
-        "location": "广东深圳",
-        "mode": "线下 / 待核验",
-        "organizer": "TikTok 卖家门户网TKFFF"
-      },
-      "sources": [
-        {
-          "title": "活动行：深圳 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/1887546683400",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-16T09:13:46.693Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 18,
-      "isNew": false
-    },
-    {
       "id": "live-event-18cm0ab",
       "kind": "event",
       "name": "2027深圳AI算力产业大会暨展览会 AIDC",
@@ -5522,490 +6534,6 @@
       "firstCollectedAt": "2026-12-23T11:37:05.010Z",
       "lastSeenAt": "2026-12-28T19:12:49.216Z",
       "seenCount": 6,
-      "isNew": false
-    },
-    {
-      "id": "live-event-1554v23",
-      "kind": "event",
-      "name": "AI教育论坛",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：广州 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%B9%BF%E5%B7%9E&tag=AI",
-      "url": "https://www.huodongxing.com/event/4888115084800",
-      "publishedAt": "01/06 周三 09:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 广州 AI 公开目录收录。主办方：校长邦；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "01/06 周三 09:00（活动行列表页，年份待核验）",
-        "location": "广东广州",
-        "mode": "线下 / 待核验",
-        "organizer": "校长邦"
-      },
-      "sources": [
-        {
-          "title": "活动行：广州 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/4888115084800",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-22T19:26:56.317Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 9,
-      "isNew": false
-    },
-    {
-      "id": "live-event-yj7xbv",
-      "kind": "event",
-      "name": "第十四届消费品数字科技大会暨AI大会",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：广州 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%B9%BF%E5%B7%9E&tag=AI",
-      "url": "https://www.huodongxing.com/event/2890853563000",
-      "publishedAt": "03/26 周五 09:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 广州 AI 公开目录收录。主办方：上海智汇极光网络科技有限公司；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "03/26 周五 09:00（活动行列表页，年份待核验）",
-        "location": "广东广州",
-        "mode": "线下 / 待核验",
-        "organizer": "上海智汇极光网络科技有限公司"
-      },
-      "sources": [
-        {
-          "title": "活动行：广州 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/2890853563000",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-11T05:57:31.783Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 33,
-      "isNew": false
-    },
-    {
-      "id": "live-event-137p28p",
-      "kind": "event",
-      "name": "AI 向实・2027 中国 AI 峰会",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：成都 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%88%90%E9%83%BD&tag=AI",
-      "url": "https://www.huodongxing.com/event/5891749154000",
-      "publishedAt": "01/09 周六 14:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 成都 AI 公开目录收录。主办方：浸成创投；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "01/09 周六 14:00（活动行列表页，年份待核验）",
-        "location": "四川成都",
-        "mode": "线下 / 待核验",
-        "organizer": "浸成创投"
-      },
-      "sources": [
-        {
-          "title": "活动行：成都 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/5891749154000",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-25T18:48:18.011Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 5,
-      "isNew": false
-    },
-    {
-      "id": "live-event-tjyl9",
-      "kind": "event",
-      "name": "AI 向实・2027 中国 AI 峰会",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：成都 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%88%90%E9%83%BD&tag=AI",
-      "url": "https://www.huodongxing.com/event/9892003735300",
-      "publishedAt": "01/09 周六 14:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 成都 AI 公开目录收录。主办方：浸成集团；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "01/09 周六 14:00（活动行列表页，年份待核验）",
-        "location": "四川成都",
-        "mode": "线下 / 待核验",
-        "organizer": "浸成集团"
-      },
-      "sources": [
-        {
-          "title": "活动行：成都 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/9892003735300",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-25T18:48:18.011Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 5,
-      "isNew": false
-    },
-    {
-      "id": "live-event-1yz90vs",
-      "kind": "event",
-      "name": "AI＋教育赛道新风口轻创峰会",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：西安 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E8%A5%BF%E5%AE%89&tag=AI",
-      "url": "https://www.huodongxing.com/event/3889832692011",
-      "publishedAt": "12/02 周三 ~ 01/31 周日（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 西安 AI 公开目录收录。主办方：科米研学社；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "12/02 周三 ~ 01/31 周日（活动行列表页，年份待核验）",
-        "location": "陕西西安",
-        "mode": "线下 / 待核验",
-        "organizer": "科米研学社"
-      },
-      "sources": [
-        {
-          "title": "活动行：西安 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/3889832692011",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-23T11:37:05.010Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 18,
-      "isNew": false
-    },
-    {
-      "id": "live-event-qc8191",
-      "kind": "event",
-      "name": "西安线下Workbuddy办公AI实战营",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：西安 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E8%A5%BF%E5%AE%89&tag=AI",
-      "url": "https://www.huodongxing.com/event/8891928962500",
-      "publishedAt": "01/16 周六 09:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 西安 AI 公开目录收录。主办方：乾策数智；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "01/16 周六 09:00（活动行列表页，年份待核验）",
-        "location": "陕西西安",
-        "mode": "线下 / 待核验",
-        "organizer": "乾策数智"
-      },
-      "sources": [
-        {
-          "title": "活动行：西安 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/8891928962500",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-17T15:10:09.693Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 13,
-      "isNew": false
-    },
-    {
-      "id": "live-event-cj54hg",
-      "kind": "event",
-      "name": "天津企业家创新沙龙2027春季创业营-加入中国一线的创业者社区:前沿创新项目AI机器人AI芯片/基础模型/推理模型",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：天津 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%A4%A9%E6%B4%A5&tag=AI",
-      "url": "https://www.huodongxing.com/event/6890701858611",
-      "publishedAt": "03/28 周日 13:30（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 天津 AI 公开目录收录。主办方：INVENTORS CLUB；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "03/28 周日 13:30（活动行列表页，年份待核验）",
-        "location": "天津南开",
-        "mode": "线下 / 待核验",
-        "organizer": "INVENTORS CLUB"
-      },
-      "sources": [
-        {
-          "title": "活动行：天津 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/6890701858611",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-27T05:57:42.088Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 5,
-      "isNew": false
-    },
-    {
-      "id": "live-event-1w1wumx",
-      "kind": "event",
-      "name": "1月16日|【长职协 AI 实战工坊· 第 13 期】把运营中台搭起来，释放团队创造力 🤖",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：长沙 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E9%95%BF%E6%B2%99&tag=AI",
-      "url": "https://www.huodongxing.com/event/2891559567000",
-      "publishedAt": "01/16 周六 14:30（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 长沙 AI 公开目录收录。主办方：王雅琴(violet)-黄金时代培训提升；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "01/16 周六 14:30（活动行列表页，年份待核验）",
-        "location": "湖南长沙",
-        "mode": "线下 / 待核验",
-        "organizer": "王雅琴(violet)-黄金时代培训提升"
-      },
-      "sources": [
-        {
-          "title": "活动行：长沙 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/2891559567000",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-14T03:50:23.960Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 31,
-      "isNew": false
-    },
-    {
-      "id": "live-event-1n030mo",
-      "kind": "event",
-      "name": "OPC同行社合肥站｜2027，如何组建你的第一支AI团队？",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：合肥 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%90%88%E8%82%A5&tag=AI",
-      "url": "https://www.huodongxing.com/event/2892816936411",
-      "publishedAt": "01/10 周日 14:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T19:12:49.216Z",
-      "summary": "活动行 合肥 AI 公开目录收录。主办方：OPC同行社；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "01/10 周日 14:00（活动行列表页，年份待核验）",
-        "location": "安徽合肥",
-        "mode": "线下 / 待核验",
-        "organizer": "OPC同行社"
-      },
-      "sources": [
-        {
-          "title": "活动行：合肥 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/2892816936411",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-23T00:32:43.794Z",
-      "lastSeenAt": "2026-12-28T19:12:49.216Z",
-      "seenCount": 19,
-      "isNew": false
-    },
-    {
-      "id": "live-event-1eo18fm",
-      "kind": "event",
-      "name": "AI技能变现公开课：如何将AI能力转化为商业价值？",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：福州 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E7%A6%8F%E5%B7%9E&tag=AI",
-      "url": "https://www.huodongxing.com/event/6893519395211",
-      "publishedAt": "01/03 周日 14:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T06:54:13.002Z",
-      "summary": "活动行 福州 AI 公开目录收录。主办方：OPC同行社；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "01/03 周日 14:00（活动行列表页，年份待核验）",
-        "location": "福建福州",
-        "mode": "线下 / 待核验",
-        "organizer": "OPC同行社"
-      },
-      "sources": [
-        {
-          "title": "活动行：福州 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/6893519395211",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-28T06:54:13.002Z",
-      "lastSeenAt": "2026-12-28T06:54:13.002Z",
-      "seenCount": 1,
-      "isNew": false
-    },
-    {
-      "id": "live-event-qnlhlo",
-      "kind": "event",
-      "name": "具身智能与物理AI论坛",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：北京 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%8C%97%E4%BA%AC&tag=AI",
-      "url": "https://www.huodongxing.com/event/2892904359900",
-      "publishedAt": "01/13 周三 09:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T06:54:13.002Z",
-      "summary": "活动行 北京 AI 公开目录收录。主办方：深圳热点资讯有限公司；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "01/13 周三 09:00（活动行列表页，年份待核验）",
-        "location": "北京海淀",
-        "mode": "线下 / 待核验",
-        "organizer": "深圳热点资讯有限公司"
-      },
-      "sources": [
-        {
-          "title": "活动行：北京 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/2892904359900",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-24T11:40:04.789Z",
-      "lastSeenAt": "2026-12-28T06:54:13.002Z",
-      "seenCount": 5,
       "isNew": false
     },
     {
@@ -6361,182 +6889,6 @@
       "isNew": false
     },
     {
-      "id": "live-event-w4u6pe",
-      "kind": "event",
-      "name": "他播 AI 直播 变现峰会--佛山站",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：佛山 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E4%BD%9B%E5%B1%B1&tag=AI",
-      "url": "https://www.huodongxing.com/event/8892904653200",
-      "publishedAt": "明天 13:30（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T06:54:13.002Z",
-      "summary": "活动行 佛山 AI 公开目录收录。主办方：波哥Ai商业实战；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "明天 13:30（活动行列表页，年份待核验）",
-        "location": "广东佛山",
-        "mode": "线下 / 待核验",
-        "organizer": "波哥Ai商业实战"
-      },
-      "sources": [
-        {
-          "title": "活动行：佛山 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/8892904653200",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-23T11:37:05.010Z",
-      "lastSeenAt": "2026-12-28T06:54:13.002Z",
-      "seenCount": 12,
-      "isNew": false
-    },
-    {
-      "id": "live-event-1q15mvn",
-      "kind": "event",
-      "name": "AI 视频切磋大会 · 济南站",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：济南 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%B5%8E%E5%8D%97&tag=AI",
-      "url": "https://www.huodongxing.com/event/8892175328400",
-      "publishedAt": "今天 13:30（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T06:54:13.002Z",
-      "summary": "活动行 济南 AI 公开目录收录。主办方：灵智未界；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "今天 13:30（活动行列表页，年份待核验）",
-        "location": "山东济南",
-        "mode": "线下 / 待核验",
-        "organizer": "灵智未界"
-      },
-      "sources": [
-        {
-          "title": "活动行：济南 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/8892175328400",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-24T11:40:04.789Z",
-      "lastSeenAt": "2026-12-28T06:54:13.002Z",
-      "seenCount": 7,
-      "isNew": false
-    },
-    {
-      "id": "live-event-1yp5jmg",
-      "kind": "event",
-      "name": "AI实战应用分享会",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：郑州 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E9%83%91%E5%B7%9E&tag=AI",
-      "url": "https://www.huodongxing.com/event/1892871902900",
-      "publishedAt": "12/26 周六 14:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T06:54:13.002Z",
-      "summary": "活动行 郑州 AI 公开目录收录。主办方：吉平；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "12/26 周六 14:00（活动行列表页，年份待核验）",
-        "location": "河南郑州",
-        "mode": "线下 / 待核验",
-        "organizer": "吉平"
-      },
-      "sources": [
-        {
-          "title": "活动行：郑州 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/1892871902900",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-24T11:40:04.789Z",
-      "lastSeenAt": "2026-12-28T06:54:13.002Z",
-      "seenCount": 4,
-      "isNew": false
-    },
-    {
-      "id": "live-event-167780s",
-      "kind": "event",
-      "name": "OPC同行社12月沙龙郑州站｜AI实战应用分享会：从个人提效到内容创作",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：郑州 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E9%83%91%E5%B7%9E&tag=AI",
-      "url": "https://www.huodongxing.com/event/7892816640311",
-      "publishedAt": "12/26 周六 14:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-28T06:54:13.002Z",
-      "summary": "活动行 郑州 AI 公开目录收录。主办方：OPC同行社；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "12/26 周六 14:00（活动行列表页，年份待核验）",
-        "location": "河南郑州",
-        "mode": "线下 / 待核验",
-        "organizer": "OPC同行社"
-      },
-      "sources": [
-        {
-          "title": "活动行：郑州 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/7892816640311",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-24T11:40:04.789Z",
-      "lastSeenAt": "2026-12-28T06:54:13.002Z",
-      "seenCount": 4,
-      "isNew": false
-    },
-    {
       "id": "live-event-720mgk",
       "kind": "event",
       "name": "【AI中国行】2027企业AI落地实战营（两天一夜·闭门实战）",
@@ -6713,50 +7065,6 @@
       "isNew": false
     },
     {
-      "id": "live-event-1f8zd4v",
-      "kind": "event",
-      "name": "GAIC 杭州全球人工智能大会———钱塘论智，生态协同",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：杭州 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%9D%AD%E5%B7%9E&tag=AI",
-      "url": "https://www.huodongxing.com/event/5890614690100",
-      "publishedAt": "03/25 周四 ~ 03/27 周六（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-27T20:45:02.672Z",
-      "summary": "活动行 杭州 AI 公开目录收录。主办方：全球人工智能大会GAIC组委会；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "03/25 周四 ~ 03/27 周六（活动行列表页，年份待核验）",
-        "location": "浙江杭州",
-        "mode": "线下 / 待核验",
-        "organizer": "全球人工智能大会GAIC组委会"
-      },
-      "sources": [
-        {
-          "title": "活动行：杭州 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/5890614690100",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-25T11:37:42.268Z",
-      "lastSeenAt": "2026-12-27T20:45:02.672Z",
-      "seenCount": 4,
-      "isNew": false
-    },
-    {
       "id": "live-event-o8erma",
       "kind": "event",
       "name": "智创新影·天府新谷OPC AI短片创意赛征集",
@@ -6842,50 +7150,6 @@
       "firstCollectedAt": "2026-11-12T22:16:58.156Z",
       "lastSeenAt": "2026-12-27T20:45:02.672Z",
       "seenCount": 59,
-      "isNew": false
-    },
-    {
-      "id": "live-event-yodus7",
-      "kind": "event",
-      "name": "（12.30/北京站）爱搜GEO主题沙龙：AI全域获客增长（右滑解锁更多城市→）",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：北京 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%8C%97%E4%BA%AC&tag=AI",
-      "url": "https://www.huodongxing.com/event/6887983777511",
-      "publishedAt": "12/30 周三 13:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-27T15:26:05.844Z",
-      "summary": "活动行 北京 AI 公开目录收录。主办方：AIDSO爱搜；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "12/30 周三 13:00（活动行列表页，年份待核验）",
-        "location": "北京朝阳",
-        "mode": "线下 / 待核验",
-        "organizer": "AIDSO爱搜"
-      },
-      "sources": [
-        {
-          "title": "活动行：北京 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/6887983777511",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-20T05:15:37.457Z",
-      "lastSeenAt": "2026-12-27T15:26:05.844Z",
-      "seenCount": 6,
       "isNew": false
     },
     {
@@ -7109,50 +7373,6 @@
       "isNew": false
     },
     {
-      "id": "live-event-ty7501",
-      "kind": "event",
-      "name": "OPC 同行社 · 东莞第 4 期｜学了一年 AI，怎么从“收藏夹”走到“真落地”？",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：东莞 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E4%B8%9C%E8%8E%9E&tag=AI",
-      "url": "https://www.huodongxing.com/event/8891794491911",
-      "publishedAt": "今天 14:30（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-27T05:57:42.088Z",
-      "summary": "活动行 东莞 AI 公开目录收录。主办方：OPC同行社；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "今天 14:30（活动行列表页，年份待核验）",
-        "location": "广东东莞",
-        "mode": "线下 / 待核验",
-        "organizer": "OPC同行社"
-      },
-      "sources": [
-        {
-          "title": "活动行：东莞 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/8891794491911",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-16T21:12:22.512Z",
-      "lastSeenAt": "2026-12-27T05:57:42.088Z",
-      "seenCount": 9,
-      "isNew": false
-    },
-    {
       "id": "live-event-1vhruxe",
       "kind": "event",
       "name": "AI 重构新商业・大湾区创二代项目路演与创业分享会",
@@ -7282,50 +7502,6 @@
       "firstCollectedAt": "2026-12-15T19:37:47.446Z",
       "lastSeenAt": "2026-12-26T23:44:40.864Z",
       "seenCount": 15,
-      "isNew": false
-    },
-    {
-      "id": "live-event-ec8b4p",
-      "kind": "event",
-      "name": "WorkBuddy大使在行动：文旅的AI免费公开课",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：昆明 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%98%86%E6%98%8E&tag=AI",
-      "url": "https://www.huodongxing.com/event/2893067691000",
-      "publishedAt": "今天 14:30（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-26T23:44:40.864Z",
-      "summary": "活动行 昆明 AI 公开目录收录。主办方：云南省旅游民宿行业协会；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "今天 14:30（活动行列表页，年份待核验）",
-        "location": "云南昆明",
-        "mode": "线下 / 待核验",
-        "organizer": "云南省旅游民宿行业协会"
-      },
-      "sources": [
-        {
-          "title": "活动行：昆明 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/2893067691000",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-25T00:20:36.882Z",
-      "lastSeenAt": "2026-12-26T23:44:40.864Z",
-      "seenCount": 4,
       "isNew": false
     },
     {
@@ -10230,182 +10406,6 @@
       "firstCollectedAt": "2026-12-19T05:25:47.735Z",
       "lastSeenAt": "2026-12-19T05:25:47.735Z",
       "seenCount": 1,
-      "isNew": false
-    },
-    {
-      "id": "live-event-1mza3tn",
-      "kind": "event",
-      "name": "AI沙龙|跨境电商FDE，一线业务落地干货",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：广州 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E5%B9%BF%E5%B7%9E&tag=AI",
-      "url": "https://www.huodongxing.com/event/2892212924200",
-      "publishedAt": "明天 15:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-19T05:25:47.735Z",
-      "summary": "活动行 广州 AI 公开目录收录。主办方：AI；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "明天 15:00（活动行列表页，年份待核验）",
-        "location": "广东广州",
-        "mode": "线下 / 待核验",
-        "organizer": "AI"
-      },
-      "sources": [
-        {
-          "title": "活动行：广州 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/2892212924200",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-19T05:25:47.735Z",
-      "lastSeenAt": "2026-12-19T05:25:47.735Z",
-      "seenCount": 1,
-      "isNew": false
-    },
-    {
-      "id": "live-event-vsyepd",
-      "kind": "event",
-      "name": "新谷OPC创业私享沙龙（第五期）AI漫剧发展趋势与创作实操",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：成都 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%88%90%E9%83%BD&tag=AI",
-      "url": "https://www.huodongxing.com/event/9891600569200",
-      "publishedAt": "今天 13:30（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-19T05:25:47.735Z",
-      "summary": "活动行 成都 AI 公开目录收录。主办方：新谷孵化器；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "今天 13:30（活动行列表页，年份待核验）",
-        "location": "四川成都",
-        "mode": "线下 / 待核验",
-        "organizer": "新谷孵化器"
-      },
-      "sources": [
-        {
-          "title": "活动行：成都 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/9891600569200",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-18T05:34:54.509Z",
-      "lastSeenAt": "2026-12-19T05:25:47.735Z",
-      "seenCount": 4,
-      "isNew": false
-    },
-    {
-      "id": "live-event-1npakpn",
-      "kind": "event",
-      "name": "智赋万企｜工擎智枢 2027 十城 “人工智能 + 制造业” 赋能对接活动正式启动",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：武汉 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E6%AD%A6%E6%B1%89&tag=AI",
-      "url": "https://www.huodongxing.com/event/9891885687800",
-      "publishedAt": "12/16 周三 ~ 02/14 周日（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-18T20:35:57.984Z",
-      "summary": "活动行 武汉 AI 公开目录收录。主办方：244793729；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "12/16 周三 ~ 02/14 周日（活动行列表页，年份待核验）",
-        "location": "湖北武汉",
-        "mode": "线下 / 待核验",
-        "organizer": "244793729"
-      },
-      "sources": [
-        {
-          "title": "活动行：武汉 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/9891885687800",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-16T09:13:46.693Z",
-      "lastSeenAt": "2026-12-18T20:35:57.984Z",
-      "seenCount": 5,
-      "isNew": false
-    },
-    {
-      "id": "live-event-y6r0u7",
-      "kind": "event",
-      "name": "Ai revolution青岛站·第二期",
-      "category": "国内 AI 活动待核验",
-      "sourceName": "活动行：青岛 AI 活动目录",
-      "sourceUrl": "https://www.huodongxing.com/events?city=%E9%9D%92%E5%B2%9B&tag=AI",
-      "url": "https://www.huodongxing.com/event/3891493354600",
-      "publishedAt": "12/28 周一 09:00（活动行列表页，年份待核验）",
-      "collectedAt": "2026-12-18T15:05:35.127Z",
-      "summary": "活动行 青岛 AI 公开目录收录。主办方：沈以诚诚诚；具体议程、嘉宾与项目展示需打开活动页核验。",
-      "confidence": "待核验",
-      "reasoning": "规则命中：国内优先公开源、AI 相关关键词、国内 AI 活动目录；活动质量、嘉宾、主办方和项目发现价值均未由 Agent 自动确认。",
-      "unknowns": [
-        "主办方、嘉宾和实际参与人群：待核验",
-        "活动质量与项目发现价值：待人工筛选",
-        "公开联系入口：请以来源页为准"
-      ],
-      "nextAction": "打开活动页，确认日期、主办方、嘉宾与是否存在创业者交流或项目展示机制。",
-      "eventMeta": {
-        "startDate": "12/28 周一 09:00（活动行列表页，年份待核验）",
-        "location": "山东青岛",
-        "mode": "线下 / 待核验",
-        "organizer": "沈以诚诚诚"
-      },
-      "sources": [
-        {
-          "title": "活动行：青岛 AI 活动目录",
-          "url": "https://www.huodongxing.com/event/3891493354600",
-          "type": "公开活动目录"
-        }
-      ],
-      "score": {
-        "novelty": 5,
-        "source": 3,
-        "relevance": 4,
-        "completeness": 2,
-        "followup": 4
-      },
-      "firstCollectedAt": "2026-12-15T19:37:47.446Z",
-      "lastSeenAt": "2026-12-18T15:05:35.127Z",
-      "seenCount": 6,
       "isNew": false
     }
   ]
